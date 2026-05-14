@@ -11,8 +11,8 @@ def main():
     else:
         basepath = sys.argv[1]
 
-    cleanup("public")
-    copy_static("static", "public")
+    cleanup("docs")
+    copy_static("static", "docs")
 
     dir_path_content = "./content"
     template_path = "./template.html"
